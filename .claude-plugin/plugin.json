@@ -1,0 +1,18 @@
+{
+  "name": "pr-review-toolkit",
+  "description": "Full-suite GitHub PR management — listing, filtering, multi-agent parallel review, and claude-workflow integration",
+  "version": "1.0.0",
+  "author": {
+    "name": "ParkerM2"
+  },
+  "homepage": "https://github.com/ParkerM2/pr-review-toolkit",
+  "license": "MIT",
+  "keywords": [
+    "pull-request",
+    "code-review",
+    "github",
+    "multi-agent",
+    "pr-management",
+    "review-automation"
+  ]
+}
